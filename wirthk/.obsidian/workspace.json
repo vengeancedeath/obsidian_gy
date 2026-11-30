@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "5ddeb5046e1a8805",
+        "id": "7d0e169765926dab",
         "type": "tabs",
         "children": [
           {
-            "id": "55736ea59627867e",
+            "id": "b75cb43f9eabb148",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CSharp/WPF/控件.md",
+                "file": "CSharp/WPF/基本知识.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "控件"
+              "title": "基本知识"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "sizeto",
+                "query": "@",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -188,38 +188,39 @@
       "clear-unused-images-plus:Clear unused images": false
     }
   },
-  "active": "55736ea59627867e",
+  "active": "b75cb43f9eabb148",
   "lastOpenFiles": [
+    "Pasted image 20261130164146.png",
+    "Pasted image 20261130164137.png",
+    "Pasted image 20261130164131.png",
+    "Pasted image 20261130163704.png",
+    "Pasted image 20261130163647.png",
+    "Pasted image 20261130163614.png",
+    "Pasted image 20261130163540.png",
     "CSharp/WPF/窗体.md",
     "CSharp/WPF/控件.md",
-    "Pasted image 20261120120125.png",
-    "Pasted image 20261120120121.png",
-    "Pasted image 20261120120050.png",
-    "Pasted image 20261119165522.png",
-    "Pasted image 20261119165505.png",
-    "Pasted image 20261119165341.png",
-    "Pasted image 20261119165042.png",
-    "Pasted image 20261119165003.png",
-    "Pasted image 20261119164946.png",
-    "Pasted image 20261119164912.png",
-    "ESP32-S3/ESP基本知识.md",
-    "CSharp/Windows Form/基本知识.md",
-    "代码基本知识.md",
-    "CSharp/Windows Form/常用控件.md",
-    "CSharp/CSharp语法/3.变量&数据类型.md",
-    "CSharp/CSharp语法/2.类&构造函数&属性.md",
-    "CSharp/CSharp语法/1.基本知识.md",
-    "CSharp/WPF/布局控件.md",
     "CSharp/WPF/基本知识.md",
+    "Pasted image 20261125102442.png",
+    "Pasted image 20261124104627.png",
+    "Pasted image 20261130134907.png",
+    "Pasted image 20261130133524.png",
+    "CSharp/CSharp语法/3.变量&数据类型.md",
+    "CSharp/WPF/布局控件.md",
+    "CSharp/Windows Form/基本知识.md",
     "CSharp/WPF/路由&&鼠标&&键盘.md",
     "CSharp/WPF/属性.md",
+    "CSharp/CSharp语法/1.基本知识.md",
+    "CSharp/CSharp语法/2.类&构造函数&属性.md",
+    "CSharp/Windows Form/常用控件.md",
+    "CSharp/Windows Form/文件.md",
+    "ESP32-S3/ESP基本知识.md",
+    "代码基本知识.md",
     "CSharp/CSharp语法/7.多态&关键词.md",
     "PID算法.md",
     "CSharp/CSharp语法/8.形参.md",
     "CSharp/CSharp语法/递归.md",
     "CSharp/CSharp语法/9.接口.md",
     "CSharp/CSharp语法/4.枚举和结构.md",
-    "CSharp/Windows Form/文件.md",
     "CSharp/WPF/鼠标.md",
     "CSharp/CSharp语法/11.泛型和委托.md",
     "CSharp/CSharp语法/10.异常.md",
